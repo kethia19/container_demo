@@ -4,7 +4,7 @@ A tiny Flutter app that uses the **`Container`** widget — a box that wraps a c
 
 ## Screenshot
 
-![Profile card built with a Container](screenshot.png)
+![Profile card built with a Container](image.png)
 
 ## Run Instructions
 
